@@ -1,6 +1,6 @@
 <div align="center">
   <h1>👋 Hi, I'm Mohamed Kacem Meherzi!</h1>
-  <h2>🎓 Final-Year Software Engineering Student | 💻 Full-Stack Developer</h2>
+  <h2>💻 Software Engineer | Digital Engineering Consultant</h2>
 </div>
 
 <p align="center">
@@ -13,7 +13,11 @@
   </a>
 </p>
 
-I'm a passionate software engineering student from **Tunis, Tunisia**, focusing on **front-end**, **back-end**, and **hybrid mobile development**. Currently exploring **DevOps** practices to deliver scalable and robust software solutions.
+I'm a software engineer and digital engineering consultant at **EY Tunisia**, building end-to-end products from polished Angular front ends to scalable NestJS and TypeScript back ends, deployed on the cloud.
+
+My expertise spans traditional ML models, LLM agents, and MCP servers, and extends to RAG pipelines, agentic AI workflows, and production-grade system design.
+
+At EY, I help clients turn ideas into well-architected, maintainable solutions, bridging business needs and technical execution.
 
 ---
 
