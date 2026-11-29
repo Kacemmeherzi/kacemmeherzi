@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Kacemmeherzi&theme=onedark&row=1&column=6&margin-w=10&margin-h=10&no-bg=true&no-frame=true" alt="GitHub Trophies"/>
+  <img src="https://gh-trophy.cdnsoft.net/?username=Kacemmeherzi&theme=onedark&row=1&column=6&margin-w=10&margin-h=10&no-bg=true&no-frame=true" alt="GitHub Trophies"/>
 </p>
 
 I'm a software engineer and digital engineering consultant at **EY Tunisia**, building end-to-end products from polished Angular front ends to scalable NestJS and TypeScript back ends, deployed on the cloud.
