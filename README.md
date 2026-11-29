@@ -7,10 +7,6 @@
   <img src="https://komarev.com/ghpvc/?username=Kacemmeherzi&color=blue" alt="Profile Views"/>
 </p>
 
-<p align="center">
-  <img src="https://gh-trophy.cdnsoft.net/?username=Kacemmeherzi&theme=onedark&row=1&column=6&margin-w=10&margin-h=10&no-bg=true&no-frame=true" alt="GitHub Trophies"/>
-</p>
-
 I'm a software engineer and digital engineering consultant at **EY Tunisia**, building end-to-end products from polished Angular front ends to scalable NestJS and TypeScript back ends, deployed on the cloud.
 
 My expertise spans traditional ML models, LLM agents, and MCP servers, and extends to RAG pipelines, agentic AI workflows, and production-grade system design.
