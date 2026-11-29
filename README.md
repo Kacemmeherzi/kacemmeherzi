@@ -124,6 +124,16 @@ At EY, I help clients turn ideas into well-architected, maintainable solutions, 
   </a>
 </p>
 
+### 🤖 AI & Agentic Skills
+<p align="left">
+  <img src="https://img.shields.io/badge/LLM_Agents-412991?style=for-the-badge&logo=openai&logoColor=white" alt="LLM Agents"/>
+  <img src="https://img.shields.io/badge/Agentic_AI-FF6F00?style=for-the-badge&logo=authelia&logoColor=white" alt="Agentic AI"/>
+  <img src="https://img.shields.io/badge/RAG_Pipelines-0066CC?style=for-the-badge&logo=databricks&logoColor=white" alt="RAG Pipelines"/>
+  <img src="https://img.shields.io/badge/MCP_Servers-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP Servers"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
+</p>
+
 ---
 
 ### 📈 GitHub Stats
